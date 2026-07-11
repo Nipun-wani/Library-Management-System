@@ -1,44 +1,120 @@
-# Library Management System
+# 📚 Library Management System
 
-## 📌 Project Description
-This is a Library Management System developed using Spring Boot. It helps manage books, users, and borrowing operations efficiently.
+A **Library Management System** built using **Spring Boot**, **Spring Security**, **Hibernate (JPA)**, and **MySQL**. The application streamlines library operations by allowing administrators to manage books, users, and book issuing/returning through a secure authentication system.
+
+---
 
 ## 🚀 Features
-- Add, update, delete books
-- Manage users
-- Issue and return books
-- Database integration using MySQL
-- REST API support
+
+- 🔐 Secure Admin Authentication using Spring Security
+- 📖 Add, Update, Delete, and View Books
+- 👤 Manage Library Users
+- 📚 Issue and Return Books
+- 🗄️ MySQL Database Integration using Spring Data JPA
+- 🌐 RESTful API Architecture
+- ✅ Input Validation
+- ⚡ Layered Architecture (Controller → Service → Repository)
+
+---
 
 ## 🛠️ Technologies Used
-- Java
+
+- Java 17
 - Spring Boot
-- Spring Data JPA
+- Spring Security
+- Spring Data JPA (Hibernate)
 - MySQL
-- HTML, CSS 
-- Bootstrap
+- Maven
+- HTML
+- CSS
+- Thymeleaf
 
-## ▶️ How to Run
+---
+
+## 📂 Project Structure
+
+```
+src
+├── main
+│   ├── java
+│   │   ├── controller
+│   │   ├── service
+│   │   ├── repository
+│   │   ├── entity
+│   │   ├── config
+│   │   └── security
+│   └── resources
+│       ├── templates
+│       ├── static
+│       └── application.properties
+```
+
+---
+
+## ⚙️ How to Run
+
 1. Clone the repository
-2. Open in IntelliJ
-3. Configure database in `application.properties`
-4. Run the Spring Boot application
 
-## 📷 Screenshots
-### Login Page
-![Login](screenshots/img1.png)
+```bash
+git clone https://github.com/Nipun-wani/Library-Management-System.git
+```
 
-### View Book
-![View Book](screenshots/img2.png)
+2. Open the project in IntelliJ IDEA or Eclipse.
 
-### Add Book
-![Add Book](screenshots/img3.png)
+3. Configure the MySQL database in `application.properties`.
 
-### Issue Book
-![Issue Book](screenshots/img4.png)
+4. Create the required database.
 
-### View Issue Book
-![View Issue Book](screenshots/img5.png)
+5. Install Maven dependencies.
 
-## 👨‍💻 Author
-Nipun Wani
+6. Run the Spring Boot application.
+
+7. Open your browser and access the application.
+
+---
+
+## 🗄️ Database
+
+**Database:** MySQL
+
+The application stores data related to:
+
+- Books
+- Users
+- Issued Books
+
+Spring Data JPA is used for database operations.
+
+---
+
+## 📌 Project Highlights
+
+- Built using Spring Boot following Layered Architecture.
+- Uses Spring Security for secure authentication.
+- Implements CRUD operations for books and users.
+- Uses Hibernate ORM for database mapping.
+- RESTful design with clean project organization.
+- Easy to extend with additional features.
+
+---
+
+## 🔮 Future Enhancements
+
+- JWT Authentication
+- Role-Based Access Control (Admin/User)
+- Book Reservation System
+- Fine Calculation
+- Email Notifications
+- Search and Filtering
+- Pagination and Sorting
+- Dashboard Analytics
+
+---
+
+## 👨‍💻 Developer
+
+**Nipun Wani**
+
+- GitHub: https://github.com/Nipun-wani
+
+---
